@@ -3,54 +3,242 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>私隱政策 / Privacy | 兔寶 Bunny Trove</title>
-<style>body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1.2rem;color:#253d32;line-height:1.7}a{color:#146b4c}nav a{margin-right:1.2rem}h1,h2,h3{line-height:1.3}</style>
+<title>私隱政策 / 隱私權政策 / Privacy | 兔寶 Bunny Trove</title>
+<style>
+body {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    max-width: 46rem;
+    margin: 3rem auto;
+    padding: 0 1.2rem;
+    color: #253d32;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+a { color: #146b4c }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.2rem }
+nav a { display: inline-flex; align-items: center; min-height: 44px }
+section { scroll-margin-top: 1rem }
+section + section { border-top: 1px solid #c6d6ce; margin-top: 2.5rem; padding-top: 1rem }
+h1, h2, h3 { line-height: 1.3 }
+h3 { margin-top: 1.8rem }
+code { font: .95em ui-monospace, SFMono-Regular, Menlo, monospace }
+</style>
 </head>
 <body>
 <header>
 <h1>兔寶 · Bunny Trove</h1>
-<nav><a href="privacy.html">私隱政策 / Privacy</a><a href="support.html">支援 / Support</a></nav>
+<nav>
+<a href="#zh-HK">香港繁體</a>
+<a href="#zh-Hant">台灣繁體</a>
+<a href="#en">English</a>
+<a href="support.html">支援 / Support</a>
+</nav>
 </header>
 <main>
-<section>
+<section lang="zh-HK" id="zh-HK">
 <h2>私隱政策</h2>
-<p>本頁說明兔寶 2.2。你輸入的記錄、匯入的文件及文字辨識都在裝置上處理。提醒使用系統本機通知。你可以在 App 內刪除記錄及管理附件。</p>
+<p>兔寶 2.2 在這部裝置上處理你輸入的記錄、匯入的文件及文字辨識。提醒使用系統本機通知。你可以在 App 內刪除記錄及管理附件。</p>
 <h3>選用的 iCloud 同步</h3>
-<p>你可以選擇把記錄及原件同步到自己的 iCloud。兔寶不會把記錄內容、OCR、檔案或帳戶識別放進技術支援報告。正式 CloudKit 組態尚未啟用。</p>
-<h3>自願的其他診斷資料</h3>
-<p>只有同步出現可辨認的錯誤或失敗，而且你在預覽後按「同意並傳送」，兔寶才會送出一份 iCloud 同步診斷。成功同步、單純離線，以及沒有可辨認錯誤的紀錄不會出現傳送入口。取消不會傳送，離線亦不會自動送出。每次都要再按同意。預覽同實際送出的是同一份內容。服務回傳的編號同有效到期時間核對成功後，才顯示已收到。收件畫面不提供客服回覆。</p>
-<p>報告只包括 App 版本及組建、系統主次版本、iPhone 或 iPad、同步代碼及階段、批准的 CloudKit 數字、分鐘時間、容量區間、待同步及失敗數量、網絡類別、重試次數及結果。它不含私人記錄、OCR、檔案、截圖、合約、電郵、帳戶、裝置或記錄識別碼、檔案摘要、路徑、自由文字、原始日誌或錯誤描述。這份資料不會連結你的身分，亦不用作追蹤。Apple 私隱申報類別是「其他診斷資料」，用途是提供 App 功能。</p>
-<h3>Cloudflare、30 日及備份</h3>
-<p>報告傳送到 reports.bunnytrove.com，由 Cloudflare 免費接收服務處理。正式同測試使用分開的資料庫。以前送到測試服務的報告，仍向該服務要求刪除。服務不提供公開讀取。正式保存由收到的 UTC 分鐘起計 30 日；到期後先隱藏，再寫下最小刪除紀錄並刪除正文。</p>
-<p>兔寶的完整備份不含這份報告，亦不含刪除憑證。還原 Cloudflare 報告庫可能暫時帶回已刪除的正文。刪除紀錄存放在另一個資料庫，必須重放完成後才會再開放接收。免費方案的資料庫備份窗是 7 日，短過 30 日保存期。Cloudflare 平台請求日誌可能在最多 7 日內保留 IP 及查詢字串；App 自己的日誌只記種類、狀態及代碼。</p>
-<h3>權限</h3>
-<p>相機、相片、加入相簿、Face ID 及本機網絡只在你使用對應功能時向系統要求，並且只在裝置上使用。傳送診斷報告不會另外要求這些權限。</p>
-<h3>刪除及遺失裝置</h3>
-<p>刪除憑證只存在這部裝置的 Keychain，不會同步，也不會放進報告正文。確認刪除後，服務刪除成功才移除本機副本及憑證。遺失裝置後，請用已經複製的報告編號電郵 bunnytrovepm@gmail.com。沒有編號時，報告沒有帳戶或裝置識別，無法按身分找回；它仍會在 30 日後到期。</p>
-<p>刪除記錄會把目前資料庫內的項目移到刪除區，可於 30 日內恢復。完整刪除 App，而不是保留資料的卸載，會移除 App 容器內的資料。你匯出、分享或交由系統及雲端另存的副本，要在那些位置另行刪除。</p>
-<h3>分享、備份及聯絡</h3>
-<p>你主動分享或匯出時，選定內容會交給你選擇的系統目的地。完整備份沒有額外密碼加密。還原會在你確認後取代本機記錄。應用鎖使用裝置認證，不會為匯出檔額外加密。</p>
-<p>如你寄信給支援，郵件由你的電郵服務處理。請不要在信裡提供密碼或完整合約。你可以要求刪除相關往來。支援電郵：bunnytrovepm@gmail.com。</p>
+<p>你可以選擇把記錄及原件同步到自己的 iCloud。技術支援報告不含記錄內容、文字辨識結果、檔案或帳戶識別資料。</p>
+<h3>舊版同步診斷（schema 1）</h3>
+<p>只有同步出現可辨認的錯誤或失敗，才會顯示「傳送錯誤報告」。你可以先預覽實際傳送的內容。每次都要按「同意並傳送」，取消或離線時不會自動傳送。兔寶核對回條編號及到期時間後，才會顯示「已收到」。這類報告屬於「其他診斷資料」。已送出的舊版同步診斷仍由原收件服務處理刪除要求。</p>
+<h3>新版運作異常報告（schema 2）</h3>
+<p>你可以主動回報問題，亦可以在發生已確認或疑似故障後預覽報告。正式環境及已部署的測試環境在這份私隱政策公開前不接受新版報告或操作記錄。公開後仍須另行開放傳送。</p>
+<p>報告只用於改善兔寶的穩定性。內容可包括 App 及系統版本、裝置類別、網絡和儲存空間狀態、故障類別及時間。「location」指 App 內出現問題的功能。詳見<a href="#fields">欄位清單</a>。報告不含私人記錄、相片、截圖、合約、電郵、裝置識別碼、檔案路徑、自由文字或原始錯誤描述。</p>
+<p>診斷資料不會連結你的身分或用作追蹤。網絡連線會產生下述資料，無法保證完全匿名。傳送報告不會收到電郵回覆。</p>
+<h3 id="zh-HK-local">本機保留</h3>
+<p>兔寶在這部裝置循環保存最近 10 分鐘的技術事件。新版待傳摘要由建立起保留 7 日，期間可重開或刪除。按「取消」不會傳送。</p>
+<h3 id="zh-HK-trace">可選操作記錄</h3>
+<p>操作記錄預設關閉。你另行同意後，兔寶才開始記錄操作類別及相對時間，最長 10 分鐘。記錄不會追溯之前的操作，離開前景或鎖機即停止。操作記錄與故障報告分開，須預覽後再確認傳送。「捨棄」只清除本機操作內容。</p>
+<h3>裝置密碼與刪除憑證</h3>
+<p>傳送報告或操作記錄前，請先設定裝置密碼。重試時亦須有密碼。未設定時仍可預覽。設定後要返回預覽再確認，兔寶不會自動補送。兔寶只向系統確認裝置是否已設定密碼，不會讀取你的密碼。</p>
+<p>兔寶為每份報告產生隨機編號，並把刪除憑證存放在這部裝置的匙圈（Keychain）。編號和刪除授權隨請求傳送，與報告正文分開。服務保存驗證用的摘要。</p>
+<p><strong>請保留報告編號。</strong>移除或重設裝置密碼可能令憑證失效，使你無法在 App 內刪除已送出的報告。重新設定密碼無法恢復已失效的憑證。</p>
+<h3>App 匯出與裝置備份</h3>
+<p>兔寶匯出的完整備份及 iCloud 同步均不包括支援報告、待傳摘要、技術事件、操作記錄或刪除憑證。兔寶亦會將新版診斷及操作記錄檔案排除於裝置備份之外。舊版同步報告另存在本機偏好設定，可能隨裝置備份還原。</p>
+<p>新建及成功升級的刪除憑證不會同步或加入裝置備份。尚未升級的舊憑證可能隨備份還原到原機，不能轉移到另一部裝置。升級不會改寫已有備份。</p>
+<h3 id="zh-HK-server">伺服器保存</h3>
+<p>正式報告由 reports.bunnytrove.com 的 Cloudflare 服務接收。正式及測試環境使用獨立資料庫。報告和操作記錄正文保存 30 日，由服務收件時所在的 UTC 分鐘起計，可提前要求刪除。即使裝置未收到回條，服務亦可能已收到資料。</p>
+<p>到期後服務先隱藏正文，再刪除。另存的刪除紀錄只含編號、驗證摘要、刪除時間及來源。免費方案可還原最近 7 日的資料庫，還原時可能暫時帶回已刪正文。服務會先按刪除紀錄再次移除這些內容，才重開收件。</p>
+<h3 id="zh-HK-platform">平台連線記錄</h3>
+<p>Cloudflare 的平台請求日誌可能保留 IP 位址及查詢字串，最長 7 日。為限制短時間內的請求次數，收件服務會用 IP 位址產生每小時更換的代碼，分開統計傳送及刪除次數。定期清理會移除超過 48 小時的計數。這些資料與報告正文分開，不會連結你的帳戶。服務自訂日誌只記種類、狀態及代碼。</p>
+<h3>要求刪除報告</h3>
+<p>在「技術支援」的「報告紀錄」選擇「要求刪除」並確認。即使未能確認收件，或裝置目前未設密碼，仍可要求刪除舊報告。你需要有效的原刪除憑證，並在原有帳戶狀態下開啟該項目及連接原收件服務。</p>
+<p>如遺失裝置或憑證失效，請把保留的報告編號電郵至 <a href="mailto:bunnytrovepm@gmail.com">bunnytrovepm@gmail.com</a> 尋求協助。編號只供查找報告，無法代替刪除憑證。沒有編號便無法按身分找回報告。請勿提供裝置密碼、驗證碼或完整合約。詳見<a href="support.html">支援</a>。</p>
+<h3>其他權限及個人資料</h3>
+<p>相機、相片、加入相簿、Face ID 及本機網絡只在你使用對應功能時向系統要求。傳送報告不會另外要求這些權限。</p>
+<p>刪除的記錄可於 30 日內從刪除區恢復。完整刪除 App 會移除 App 容器內的資料，卸載則保留資料。匯出、分享或另存於系統及雲端的副本須在各處另行刪除。匯出的完整備份沒有額外密碼加密。</p>
+<p>確認還原完整備份後，本機記錄、關聯、提醒及設定會由備份取代。</p>
+<p>你主動寄給支援的電郵由電郵服務處理。你可以要求我們刪除相關的往來電郵。</p>
 </section>
-<section lang="en">
+<section lang="zh-Hant" id="zh-Hant">
+<h2>隱私權政策</h2>
+<p>兔寶 2.2 在這台裝置上處理你輸入的紀錄、匯入的文件及文字辨識。提醒使用系統本機通知。你可以在 App 內刪除紀錄及管理附件。</p>
+<h3>選用的 iCloud 同步</h3>
+<p>你可以選擇將紀錄及原始檔案同步到自己的 iCloud。技術支援報告不含紀錄內容、文字辨識結果、檔案或帳號識別資料。</p>
+<h3>舊版同步診斷（schema 1）</h3>
+<p>只有同步出現可辨識的錯誤或失敗，才會顯示「傳送錯誤報告」。你可以先預覽實際送出的內容。每次都要點選「同意並送出」，取消或離線時不會自動送出。兔寶核對回條編號及到期時間後，才會顯示「已收到」。這類報告屬於「其他診斷資料」。已經送出的舊版同步診斷仍由原收件服務處理刪除要求。</p>
+<h3>新版運作異常報告（schema 2）</h3>
+<p>你可以主動回報問題，也可以在發生已確認或疑似異常後預覽報告。正式環境及已部署的測試環境在這份隱私權政策公開前不接受新版報告或操作紀錄。公開後仍須另外開放傳送。</p>
+<p>報告只用於改善兔寶的穩定性。內容可能包括 App 與系統版本、裝置類別、網路和儲存空間狀態、異常類別及時間。「location」指 App 內發生問題的功能。詳見<a href="#fields">欄位清單</a>。報告不含私人紀錄、照片、截圖、合約、電子郵件、裝置識別碼、檔案路徑、自由輸入的文字或原始錯誤描述。</p>
+<p>診斷資料不會連結你的身分或用於追蹤。網路連線會產生下列資料，無法保證完全匿名。送出報告後不會收到電子郵件回覆。</p>
+<h3 id="zh-Hant-local">留在這台裝置</h3>
+<p>兔寶在這台裝置循環保存最近 10 分鐘的技術事件。新版待傳送摘要自建立起保留 7 日，期間可重新開啟或刪除。點選「取消」不會送出。</p>
+<h3 id="zh-Hant-trace">可選操作紀錄</h3>
+<p>操作紀錄預設關閉。你另外同意後，兔寶才開始記錄操作類別及相對時間，最長 10 分鐘。紀錄不會回溯先前的操作，離開前景或鎖定裝置就會停止。操作紀錄與異常報告分開，須預覽後再確認傳送。「捨棄」只會清除裝置上的操作內容。</p>
+<h3>裝置密碼與刪除憑證</h3>
+<p>傳送報告或操作紀錄前，請先設定裝置密碼。重試時也須有密碼。未設定時仍可預覽。設定後要回到預覽再次確認，兔寶不會自動補送。兔寶只向系統確認裝置是否已設定密碼，不會讀取你的密碼。</p>
+<p>兔寶為每份報告產生隨機編號，並將刪除憑證存放在這台裝置的鑰匙圈（Keychain）。編號與刪除授權隨請求傳送，和報告本文分開。服務會儲存供驗證用的摘要。</p>
+<p><strong>請保留報告編號。</strong>移除或重設裝置密碼可能導致憑證失效，使你無法在 App 內刪除已送出的報告。重新設定密碼無法恢復已失效的憑證。</p>
+<h3>App 匯出與裝置備份</h3>
+<p>兔寶匯出的完整備份及 iCloud 同步均不包含支援報告、待傳送摘要、技術事件、操作紀錄或刪除憑證。兔寶也會將新版診斷及操作紀錄檔案排除在裝置備份之外。舊版同步報告另存於本機偏好設定，可能隨裝置備份回復。</p>
+<p>新建及成功升級的刪除憑證不會同步或納入裝置備份。尚未升級的舊憑證可能隨備份回復到原本的裝置，無法移轉到其他裝置。升級不會改寫既有備份。</p>
+<h3 id="zh-Hant-server">伺服器保存</h3>
+<p>正式報告由 reports.bunnytrove.com 的 Cloudflare 服務接收。正式及測試環境使用獨立的資料庫。報告及操作紀錄本文保存 30 日，從服務收件時所在的 UTC 分鐘起算，可提前要求刪除。即使裝置沒有收到回條，服務也可能已收到資料。</p>
+<p>到期後服務會先隱藏本文，再刪除。另存的刪除紀錄只包含編號、驗證摘要、刪除時間及來源。免費方案可回復最近 7 日的資料庫，回復時可能暫時帶回已刪除的內容。服務會先依刪除紀錄再次移除這些內容，才重新開放收件。</p>
+<h3 id="zh-Hant-platform">平台連線紀錄</h3>
+<p>Cloudflare 的平台請求日誌可能保留 IP 位址及查詢字串，最長 7 日。為限制短時間內的請求次數，收件服務會用 IP 位址產生每小時更換的代碼，分別統計傳送及刪除次數。定期清理會移除超過 48 小時的計數。這些資料與報告本文分開，不會連結你的帳號。服務自訂日誌只記錄種類、狀態及代碼。</p>
+<h3>要求刪除報告</h3>
+<p>在「技術支援」的「報告記錄」點選「要求刪除」並確認。即使無法確認收件，或裝置目前未設密碼，仍可要求刪除舊報告。你需要有效的原刪除憑證，並在原本的帳號狀態下開啟該項目及連上原收件服務。</p>
+<p>若遺失裝置或憑證失效，請將保留的報告編號寄至 <a href="mailto:bunnytrovepm@gmail.com">bunnytrovepm@gmail.com</a> 尋求協助。編號只用於查找報告，無法取代刪除憑證。沒有編號就無法依身分找回報告。請勿提供裝置密碼、驗證碼或完整合約。詳見<a href="support.html#zh-Hant">支援</a>。</p>
+<h3>其他權限與個人資料</h3>
+<p>相機、照片、加入相簿、Face ID 及區域網路只在你使用對應功能時向系統要求。傳送報告不會另外要求這些權限。</p>
+<p>刪除的紀錄可在 30 日內從刪除區復原。完整刪除 App 會移除 App 容器內的資料，卸載則保留資料。匯出、分享或另存於系統及雲端的副本須在各處另外刪除。匯出的完整備份沒有額外密碼加密。</p>
+<p>確認還原完整備份後，備份內容會取代本機紀錄、關聯、提醒與設定。</p>
+<p>你主動寄給支援的電子郵件由郵件服務處理。你可以要求我們刪除相關的往來郵件。</p>
+</section>
+<section lang="en" id="en">
 <h2>Privacy policy</h2>
-<p>This page describes Bunny Trove 2.2. Records you enter, files you import, and text recognition stay on your device. Reminders use local system notifications. You can delete records and manage attachments in the app.</p>
+<p>Bunny Trove 2.2 processes your records and imported files on this device. Text recognition also runs on the device. Reminders use local notifications. You can delete records and manage attachments in the app.</p>
 <h3>Optional iCloud sync</h3>
-<p>You can choose to sync records and original files to your own iCloud. Bunny Trove does not put record contents, OCR, files, or account identifiers into a technical support report. The production CloudKit configuration is not enabled.</p>
-<h3>Voluntary Other Diagnostic Data</h3>
-<p>Bunny Trove sends an iCloud sync diagnostic only when sync has an identifiable error or failure, and only after you review it and tap Agree and Send. A successful sync, simply being offline, or a record with no identifiable error does not offer a send action. Cancel sends nothing, and an offline report is not sent automatically. Each send needs a new agreement. The preview and the submitted report are the same content. The app shows Received only after the returned reference and a valid expiry match. The receipt screen has no customer-service reply.</p>
-<p>A report includes only the app version and build, the system major and minor versions, iPhone or iPad, sync codes and stages, approved CloudKit numbers, minute-precision times, a capacity range, pending and failed counts, a network category, and retry counts and results. It does not include private records, OCR, files, screenshots, contracts, email, accounts, device or record identifiers, file hashes, paths, free text, raw logs, or error descriptions. This data is not linked to your identity and is not used for tracking. The Apple privacy category is Other Diagnostic Data, used for app functionality.</p>
-<h3>Cloudflare, 30 days, and backups</h3>
-<p>Reports are sent to reports.bunnytrove.com and processed by the free Cloudflare intake service. Production and testing use separate databases. A report sent earlier to the testing service is deleted on that service. There is no public way to read a report. Formal retention is 30 days from the UTC minute it is received. After that, the report is hidden, a minimal deletion record is written, and the body is deleted.</p>
-<p>A complete Bunny Trove backup does not include the report or its deletion credential. Restoring the Cloudflare report database can temporarily bring a deleted body back. Deletion records are kept in a separate database and must be replayed before intake opens again. The free database backup window is 7 days, which is shorter than the 30-day retention. Cloudflare platform request logs may keep an IP address and query string for up to 7 days. The app’s own log records only the kind, status, and code.</p>
-<h3>Permissions</h3>
-<p>Camera, Photos, adding to Photos, Face ID, and Local Network are requested only when you use those features, and they stay on the device. Sending a diagnostic report does not ask for them again.</p>
-<h3>Deletion and a lost device</h3>
-<p>The deletion credential stays in this device’s Keychain. It is not synced and is not part of the report. After you confirm deletion and the service succeeds, the local copy and credential are removed. If the device is lost, email the copied report reference to bunnytrovepm@gmail.com. Without that reference, the report has no account or device identifier and cannot be found by identity. It still expires after 30 days.</p>
-<p>Deleting a record moves it to the trash in the current database, where it can be restored for 30 days. Deleting the app, rather than offloading it while keeping its data, removes the app-container data. Manage exported, shared, system, or cloud copies at those destinations.</p>
-<h3>Sharing, backups, and contact</h3>
-<p>When you share or export, the selected content goes to the system destination you choose. A complete backup has no extra password encryption. Restoring it replaces local records after you confirm. The app lock uses device authentication and does not encrypt exported files.</p>
-<p>If you email support, your email service handles the message. Do not include passwords or complete contract details. You can ask for that correspondence to be deleted. Support email: bunnytrovepm@gmail.com.</p>
+<p>You can sync your records and original files to your own iCloud. Technical support reports exclude record contents, recognized text, files and account identifiers.</p>
+<h3>Older sync diagnostics (schema 1)</h3>
+<p>Send Error Report appears only for an identifiable sync error or failure. You can preview exactly what will be sent. Each submission requires you to tap Agree and Send. Cancelling sends nothing. The app does not send automatically when you reconnect. It shows Received only after verifying the reference and expiry in the receipt. These reports are classified as Other Diagnostic Data. An already sent sync diagnostic can be deleted through the service that received it.</p>
+<h3>New failure reports (schema 2)</h3>
+<p>You can report a problem yourself or preview a report after a confirmed or suspected failure. Production and the deployed test service cannot accept new failure reports or operation records until this privacy policy is published. Sending must also be enabled separately.</p>
+<p>We use reports only to improve app stability. They may include app and system versions, device type, network and storage status, failure type and timing. The <code>location</code> field identifies the affected part of the app. See the <a href="#fields">field list</a>. Reports exclude private records, photos, screenshots, contracts, email, device identifiers, file paths, free text and raw error descriptions.</p>
+<p>We do not link diagnostic data to your identity or use it for tracking. Network requests generate the connection data described below, so we cannot guarantee complete anonymity. Sending a report does not generate an email reply.</p>
+<h3 id="en-local">On this device</h3>
+<p>The app keeps technical events from the last 10 minutes on this device. You can reopen or delete an unsent failure summary for up to 7 days after it was created. Cancel sends nothing.</p>
+<h3 id="en-trace">Optional operation records</h3>
+<p>Recording is off by default. With your separate consent, the app records only action categories and relative times for up to 10 minutes. Recording starts when you agree and stops when the app leaves the foreground or the device locks. You review and confirm each operation record separately from a failure report. Discard clears only the local recording.</p>
+<h3>Device passcode and deletion credentials</h3>
+<p>You need a device passcode to send or retry a report or operation record. You can still preview it without a passcode. After setting one, return to the preview and confirm again. Nothing is sent automatically. Bunny Trove checks the passcode setting with the system and cannot read your passcode.</p>
+<p>The app generates a random reference for each report and keeps its deletion credential in this device’s Keychain. The reference and deletion authorization travel separately from the report body in the request. The service stores a digest for verification.</p>
+<p><strong>Keep your report reference.</strong> Removing or resetting your device passcode can invalidate the credential and prevent deletion in the app. Setting a new passcode cannot restore an invalidated credential.</p>
+<h3>App exports and device backups</h3>
+<p>Complete backups exported by Bunny Trove and iCloud sync exclude support reports, unsent summaries, technical events, operation records and deletion credentials. The app also marks new diagnostic and operation record files for exclusion from device backups. Older sync reports stored in local preferences may return when you restore a device backup.</p>
+<p>New and successfully upgraded deletion credentials do not sync or enter device backups. An older credential that has not been upgraded may be restored to the original device from a backup. It cannot transfer to a different device. Upgrading leaves existing backups intact.</p>
+<h3 id="en-server">On the server</h3>
+<p>Cloudflare processes production reports at reports.bunnytrove.com. Testing and production use separate databases. The service keeps report and operation record contents for 30 days from the UTC minute of receipt unless deleted earlier. It may have received a submission even if your device did not receive a receipt.</p>
+<p>At expiry the service hides the content, then deletes it. A separate deletion record retains only the reference, verification digest, deletion time and source. The free plan allows database recovery within 7 days. A restore can temporarily bring deleted content back. The service reapplies deletion records before reopening intake.</p>
+<h3 id="en-platform">Connection logs</h3>
+<p>Cloudflare platform logs may retain IP addresses and query strings for up to 7 days. To limit requests, the service derives a code from the IP address that changes every hour and counts submissions and deletion requests separately. Scheduled cleanup removes counters older than 48 hours. These data are separate from the report body and are not linked to your account. Custom service logs contain only the type, status and code.</p>
+<h3>Requesting deletion</h3>
+<p>In Technical Support, open Report History, tap Request Deletion and confirm. You can request deletion even if the receipt is unconfirmed or the device currently has no passcode. The original credential must still work, the entry must be available in the original account context and the app must be able to reach the original service.</p>
+<p>If you lose the device or the credential stops working, email your saved report reference to <a href="mailto:bunnytrovepm@gmail.com">bunnytrovepm@gmail.com</a> for help. The reference helps locate the report but cannot replace the deletion credential. Without it, we cannot find a report by identity. Never send a passcode, verification code or complete contract. See <a href="support.html#en">Support</a>.</p>
+<h3>Other permissions and personal data</h3>
+<p>The app requests Camera, Photos, permission to add to Photos, Face ID and Local Network access only when you use those features. Sending a report requires no additional access to them.</p>
+<p>You can recover records from the trash for 30 days. Deleting the app removes its container data. Offloading keeps that data. Delete exported, shared, system or cloud copies separately at their destinations. The app adds no extra password encryption to exported backups. </p>
+<p>When you confirm a full restore, the backup replaces your local records, links, reminders and settings.</p>
+<p>Your email provider handles messages you send to support. You can ask us to delete your email correspondence with support.</p>
+</section>
+<section id="fields">
+<h2>欄位 / Fields</h2>
+<p>新版報告及操作記錄的傳送狀態 / <span lang="en">New report and operation record status</span> <code id="transmission">closed-until-policy-update</code></p>
+<p id="schema-2-limits" data-events="50" data-bytes="16384">schema 2 最多 50 項事件，16 KiB。<span lang="en">Up to 50 events and 16 KiB per report.</span></p>
+<h3>schema 1 root</h3>
+<ul id="schema-1-root">
+<li><code>app</code></li>
+<li><code>capacity</code></li>
+<li><code>captured</code></li>
+<li><code>counts</code></li>
+<li><code>device</code></li>
+<li><code>diagnostics</code></li>
+<li><code>network</code></li>
+<li><code>product</code></li>
+<li><code>schema</code></li>
+<li><code>system</code></li>
+</ul>
+<h3>schema 1 app</h3>
+<ul id="schema-1-app">
+<li><code>build</code></li>
+<li><code>version</code></li>
+</ul>
+<h3>schema 1 system</h3>
+<ul id="schema-1-system">
+<li><code>major</code></li>
+<li><code>minor</code></li>
+</ul>
+<h3>schema 1 counts</h3>
+<ul id="schema-1-counts">
+<li><code>failed</code></li>
+<li><code>pending</code></li>
+</ul>
+<h3>schema 1 diagnostic</h3>
+<ul id="schema-1-diagnostic">
+<li><code>ck</code></li>
+<li><code>code</code></li>
+<li><code>ended</code></li>
+<li><code>result</code></li>
+<li><code>retries</code></li>
+<li><code>stage</code></li>
+<li><code>started</code></li>
+</ul>
+<h3>schema 2 root</h3>
+<ul id="schema-2-root">
+<li><code>app</code></li>
+<li><code>capacity</code></li>
+<li><code>captured</code></li>
+<li><code>device</code></li>
+<li><code>events</code></li>
+<li><code>location</code></li>
+<li><code>network</code></li>
+<li><code>product</code></li>
+<li><code>schema</code></li>
+<li><code>source</code></li>
+<li><code>span</code></li>
+<li><code>system</code></li>
+</ul>
+<h3>schema 2 app</h3>
+<ul id="schema-2-app">
+<li><code>build</code></li>
+<li><code>version</code></li>
+</ul>
+<h3>schema 2 system</h3>
+<ul id="schema-2-system">
+<li><code>major</code></li>
+<li><code>minor</code></li>
+</ul>
+<h3>schema 2 event</h3>
+<ul id="schema-2-event">
+<li><code>age</code></li>
+<li><code>module</code></li>
+<li><code>outcome</code></li>
+<li><code>retries</code></li>
+<li><code>signal</code></li>
+<li><code>stall</code></li>
+</ul>
+<h3>operation record</h3>
+<ul id="trace-root">
+<li><code>events</code></li>
+<li><code>span</code></li>
+</ul>
+<ul id="trace-event">
+<li><code>age</code></li>
+<li><code>category</code></li>
+</ul>
+<h3>正文排除的帳戶欄位 / <span lang="en">Excluded account fields</span></h3>
+<ul id="account-keys">
+<li><code>account</code></li>
+<li><code>accountid</code></li>
+<li><code>appleid</code></li>
+</ul>
+<h3>與正文分開傳送 / <span lang="en">Sent separately from the body</span></h3>
+<ul id="separate-keys">
+<li><code>transmissionID</code></li>
+<li><code>deletionAuthorization</code></li>
+</ul>
 </section>
 </main>
 </body>
